@@ -51,6 +51,11 @@ NetConsole features native integration with the **Model Context Protocol (MCP)**
 ![MAC Addresses](img/netconsole-mac-addresses.png)
 </details>
 
+### Full System Architecture (incl. MCP Server for AI Agents)
+![NetConsole Architecture](docs/architecture.png)
+
+> Items marked in red are areas still to be hardened (write tools without dry-run, plaintext secrets in `.env`, publicly routed Adminer). Diagram labels are in Vietnamese — editable source: [docs/architecture.html](docs/architecture.html).
+
 <details>
 <summary>🏗️ Architecture & Network Topology Diagrams</summary>
 

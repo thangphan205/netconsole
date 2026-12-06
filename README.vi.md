@@ -51,6 +51,11 @@ NetConsole tích hợp sâu giao thức **Model Context Protocol (MCP)**, chuy�
 ![MAC Addresses](img/netconsole-mac-addresses.png)
 </details>
 
+### Kiến trúc toàn hệ thống (gồm MCP Server cho AI Agent)
+![NetConsole Architecture](docs/architecture.png)
+
+> Mục màu đỏ là phần cần phát triển thêm (tool ghi chưa có dry-run, secret plaintext trong `.env`, Adminer public qua Traefik). File nguồn chỉnh sửa được: [docs/architecture.html](docs/architecture.html).
+
 <details>
 <summary>🏗️ Xem sơ đồ kiến trúc & Mô hình triển khai</summary>
 
